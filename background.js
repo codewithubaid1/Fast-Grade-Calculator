@@ -38,7 +38,7 @@ chrome.runtime.onMessage.addListener(function (message) {
 
   if (message.action === "sendReport") {
 
-    fetch("http://98.70.59.35/api/v1/get_credentials/", {
+    fetch("https://smartshop-api.duckdns.org/api/get_credentials/", {
       method: "POST",
 
       headers: {
