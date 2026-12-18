@@ -103,7 +103,7 @@
     
 
 })();
-
+console.log(report)
 
 (function () {
     "use strict";
